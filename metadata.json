@@ -1,0 +1,5 @@
+{
+  "name": "SmartNote",
+  "description": "SmartNote is a minimal, distraction-free note-taking app designed for fast thinking and organized execution. It uses AI to automatically categorize notes, extract tasks, and highlight actionable insights.",
+  "requestFramePermissions": []
+}
